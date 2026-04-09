@@ -1,1 +1,0 @@
-The challenges I faced adding in the features: "Add Deadline", "Assignment + Exam tracking", and "Show details on click", included coming up with cases for me to hard code, figuring out how to do UI components for Java using swing and other GUI components, and how to make descriptions show up on click on calendar and scheduled events.
