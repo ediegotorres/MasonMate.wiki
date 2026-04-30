@@ -1,0 +1,1 @@
+There weren't any significant changes to requirements and/or design. There was some more details added such as the ability to view an event after it was added. The need for this was identified after the MVP was made. It was not intuitive to only input events and not be able to see the details.
